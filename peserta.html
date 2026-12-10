@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data peserta Seminar Kewirausahaan">
+  <title>Data Peserta | EntrepreneurHub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span class="brand-mark">E</span> EntrepreneurHub</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Beranda</a><a href="index.html#tentang">Tentang</a>
+        <a href="index.html#jadwal">Jadwal</a><a href="daftar.html">Daftar & Tiket</a>
+        <a class="active" href="peserta.html">Data Peserta</a>
+      </div>
+    </nav>
+  </header>
+  <main class="page-main">
+    <section class="page-banner"><div class="container"><span class="eyebrow">PENGELOLAAN PESERTA</span><h1>Data peserta</h1><p>Daftar peserta yang sudah mengisi formulir pendaftaran.</p></div></section>
+    <section class="container participants-section">
+      <div class="stats-grid">
+        <article class="stat-card"><small>Total pendaftar</small><strong id="totalPeserta">0</strong><span>Orang terdaftar</span></article>
+        <article class="stat-card"><small>Total tiket dipesan</small><strong id="totalTiket">0</strong><span>Tiket</span></article>
+        <article class="stat-card"><small>Total nilai pesanan</small><strong id="totalPendapatan">Rp0</strong><span>Simulasi pemesanan</span></article>
+      </div>
+      <div class="table-card">
+        <div class="table-heading"><div><span class="eyebrow">DAFTAR REGISTRASI</span><h2>Peserta seminar</h2></div><a class="btn btn-primary btn-small" href="daftar.html">+ Tambah Peserta</a></div>
+        <div class="search-row"><input type="search" id="searchPeserta" placeholder="Cari nama atau email peserta..." aria-label="Cari peserta"><button class="btn btn-outline btn-small" id="resetSearch" type="button">Reset</button></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>No.</th><th>Nama</th><th>Email</th><th>Jenis Tiket</th><th>Jumlah</th><th>Total</th><th>Aksi</th></tr></thead>
+            <tbody id="participantTable"><tr><td colspan="7" class="empty-state">Belum ada peserta yang mendaftar.</td></tr></tbody>
+          </table>
+        </div>
+        <p class="tiny-note">Data tersimpan pada LocalStorage browser yang digunakan. Data tidak otomatis berpindah ke perangkat lain.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">E</span> EntrepreneurHub</a><p>© 2026 EntrepreneurHub. Seminar Kewirausahaan.</p></div></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
